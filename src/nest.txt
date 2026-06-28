@@ -1,0 +1,14 @@
+AI ASSISTANT CHAT
+
+AIConversation
+- _id
+- userId
+- title
+- createdAt
+
+AIMessage
+- _id
+- conversationId
+- role
+- content
+- createdAt
